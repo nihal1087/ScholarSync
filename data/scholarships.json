@@ -292,7 +292,7 @@
     "category": "Scholarship",
     "tags": {
       "state": "All India",
-      "gender": "All",
+      "gender": "Female",
       "class": [
         "Class 10",
         "UG",
@@ -307,18 +307,18 @@
       "min_percentage": 60,
       "max_family_income": 250000
     },
-    "scholarship_amount": "Variable",
-    "application_deadline": "Open",
-    "provider": "Buddy4Study",
+    "scholarship_amount": "A scholarship up to ₹5,500 per annum",
+    "application_deadline": "2026-11-30",
+    "provider": "Puducherry Scholarships",
     "region": "India",
     "summary": "Selected candidates will receive the following benefits for the duration of 10 months:- Item Day Scholars (in ₹) Hostellers (in ₹) Monthly Annually Monthly Annually Scholarship...",
     "eligibility": "To be eligible, an applicant must:- belong to the Scheduled Tribe (ST) category be a permanent resident/domicile of Himachal Pradesh be studying from Class 11 to the postgraduate level at any recognised institution/university/college not be a beneficiary of...",
     "benefits": "The selected scholars will receive the following components for the complete duration of the course:- 1) Compulsory non-refundable fees, including tuition fees as fixed by the fee fixation/rationalisation committee of...",
     "key_points": [
-      "Check official link for details"
+      "Apply by 2026-11-30"
     ],
     "apply_link": "https://scholarships.gov.in/",
-    "url": "https://www.buddy4study.com/scholarship/post-matric-scholarship-for-sc-goa"
+    "url": "https://www.buddy4study.com/scholarship/pre-matric-scholarship-for-st-students-puducherry"
   },
   {
     "scholarship_name": "Inlaks-Attakkalari Dance Studentship 2026 | [Win up to Up to ₹3,00,000]",
@@ -1221,7 +1221,7 @@
       "Check official link for details"
     ],
     "apply_link": "https://scholarships.gov.in/",
-    "url": "https://www.buddy4study.com/scholarship/oasis-pre-matric-scholarships-2026"
+    "url": "https://www.buddy4study.com/scholarship/pre-matric-scholarships-class-9-10-for-st-students-odisha-2026"
   },
   {
     "scholarship_name": "OP Jindal Engineer & Management Scholarships 2026 | [Win up to ₹1,50,000 per annum]",
@@ -1331,7 +1331,7 @@
       "Check official link for details"
     ],
     "apply_link": "https://scholarships.gov.in/",
-    "url": "https://www.buddy4study.com/scholarship/post-matric-scholarship-for-sc-students-delhi"
+    "url": "https://www.buddy4study.com/scholarship/postmatric-scholarship-for-sc-students-delhi"
   },
   {
     "scholarship_name": "Sadhana Forest Fellowship | WIN Stipend along with other benefits",
@@ -2425,7 +2425,7 @@
     "url": "https://www.buddy4study.com/scholarship/nsp-scholarships-for-top-class-education-for-students-with-disabilities"
   },
   {
-    "scholarship_name": "NSP Centrally Sponsored Post-Matric Scholarship to SC Students, Sikkim 2026 | [Win an annual academic allowances ₹13,500 and other benefits]",
+    "scholarship_name": "Centrally Sponsored Scheme of Post-Matric Scholarship for SC Students, Jammu and Kashmir 2024 | [Win an annual academic allowances ₹13,500...",
     "category": "Scholarship",
     "tags": {
       "state": "Manipur",
@@ -2454,7 +2454,7 @@
       "Check official link for details"
     ],
     "apply_link": "https://scholarships.gov.in/home",
-    "url": "https://www.buddy4study.com/scholarship/nsp-postmatric-scholarship-for-sc-students-meghalaya"
+    "url": "https://www.buddy4study.com/scholarship/nsp-centrally-sponsored-post-matric-scholarship-scheme-for-sc-students-jammu-and-kashmir"
   },
   {
     "scholarship_name": "NSP Pre-Matric Scholarship for ST Students (Center Sector), Uttarakhand 2025-26 | [Win up to ₹6,250 per annum]",
@@ -2499,18 +2499,18 @@
       "min_percentage": 60,
       "max_family_income": 200000
     },
-    "scholarship_amount": "An annual scholarship of ₹4,000",
-    "application_deadline": "2026-10-31",
-    "provider": "Dadra Nagar Haveli and Daman & Diu Scholarships",
+    "scholarship_amount": "A monthly scholarship up to ₹525 and other grants",
+    "application_deadline": "2026-11-30",
+    "provider": "Puducherry Scholarships",
     "region": "India",
     "summary": "The eligible students will receive the following awards:- Item Day Scholars Hostellers Scholarship (In ₹ per month for 10 months) 225 525 Books and Ad hoc grant (In ₹ per annum)...",
     "eligibility": "To be eligible, an applicant must:- be an Indian citizen be a domicile of Dadra Nagar Haveli or Daman and Diu belong to the Other Backwards Classes (OBC) category be studying full-time in Class 9 or 10 in a government school/institute have a minimum of 75%...",
     "benefits": "Selected candidates will receive the following benefits for the duration of 10 months:- Item Day Scholars (in ₹) Hostellers (in ₹) Monthly Annually Monthly Annually Scholarship for 10 months 225 2,250 525 5,250 Books...",
     "key_points": [
-      "Apply by 2026-10-31"
+      "Apply by 2026-11-30"
     ],
-    "apply_link": "https://scholarships.gov.in/allschemesdomicile",
-    "url": "https://www.buddy4study.com/scholarship/pm-yasasvi-pre-matric-scholarship-scheme-for-obc-students-class-nine-and-ten-dnhdd"
+    "apply_link": "https://scholarships.gov.in/",
+    "url": "https://www.buddy4study.com/scholarship/pre-matric-scholarship-for-st-students-puducherry"
   },
   {
     "scholarship_name": "INSPIRE Awards MANAK Scheme 2026-27 | [Win an award of ₹10,000]",
@@ -6274,34 +6274,6 @@
     "url": "https://www.buddy4study.com/scholarship/sakal-india-foundation-career-development-scholarship"
   },
   {
-    "scholarship_name": "AICTE Swanath Scholarship Scheme 2026-27",
-    "category": "Scholarship",
-    "tags": {
-      "state": "All India",
-      "gender": "All",
-      "class": [
-        "UG",
-        "Diploma"
-      ]
-    },
-    "requirements": {
-      "min_percentage": 60,
-      "max_family_income": 600000
-    },
-    "scholarship_amount": "₹50,000 per annum for every year of study",
-    "application_deadline": "2026-11-30",
-    "provider": "All India Council For Technical Education (AICTE) Scholarships 2026-27",
-    "region": "India",
-    "summary": "Selected candidates will receive a lump sum of ₹50,000 per year through the DBT mode to cover college fees, computer purchases, stationery, books, equipment, software, etc. This...",
-    "eligibility": "To be eligible, an applicant must:- be an Indian national be a ward impacted by COVID-19 (i.e., lost one or both parents due to COVID-19) or a ward of Armed Forces and Central Paramilitary Forces personnel martyred in action (Shaheed) or a ward of a PwD...",
-    "benefits": "Selected candidates will receive a lump sum of ₹50,000 per year through the DBT mode to cover college fees, computer purchases, stationery, books, equipment, software, etc. This amount is for the entire year of study...",
-    "key_points": [
-      "Apply by 2026-11-30"
-    ],
-    "apply_link": "https://scholarships.gov.in/",
-    "url": "https://www.buddy4study.com/scholarship/aicte-swanath-scholarship-scheme-technical-diploma-degree"
-  },
-  {
     "scholarship_name": "Vikash Educational Charitable Trust Scholarship 2026–27 | Financial assistance",
     "category": "Scholarship",
     "tags": {
@@ -6403,7 +6375,7 @@
       "Apply by 2026-11-30"
     ],
     "apply_link": "https://forms.buddy4study.com/application/IASP5/instruction",
-    "url": "https://www.buddy4study.com/scholarship/indic-ai-scholarship-program-cuet"
+    "url": "https://www.buddy4study.com/scholarship/indic-ai-scholarship-program-clat"
   },
   {
     "scholarship_name": "Mina Swaminathan Media Fellowship 2027 | Win ₹60,000",
@@ -6808,7 +6780,7 @@
     "url": "https://www.buddy4study.com/scholarship/atree-ihr-fellowship"
   },
   {
-    "scholarship_name": "NCDC Internship Programme 2027 | Get Variable Benefits",
+    "scholarship_name": "PRS Legislative Research Internship | Get Variable Benefits",
     "category": "Internship",
     "tags": {
       "state": "All India",
@@ -6829,8 +6801,8 @@
     "key_points": [
       "Check official link for details"
     ],
-    "apply_link": "https://www.buddy4study.com/scholarship/vidhi-bengal-internship-programme",
-    "url": "https://www.buddy4study.com/scholarship/vidhi-bengal-internship-programme"
+    "apply_link": "https://www.buddy4study.com/scholarship/ncdc-internship-programme",
+    "url": "https://www.buddy4study.com/scholarship/ncdc-internship-programme"
   },
   {
     "scholarship_name": "Vylor Agritech Scholarship Program for Postgraduate & PhD Students FY 26-27",
@@ -6859,7 +6831,7 @@
       "Apply by 2026-11-30"
     ],
     "apply_link": "https://www.buddy4study.com/application/VASP2/instruction",
-    "url": "https://www.buddy4study.com/scholarship/vylor-agritech-scholarship-program-for-postgraduate-students-fy-26-27"
+    "url": "https://www.buddy4study.com/scholarship/vylor-agritech-scholarship-program-for-undergraduate-students-fy-26-27"
   },
   {
     "scholarship_name": "University of Exeter Excellence Scholarship 2025-26 | [Win up to GBP 10,000 tuition fee discount]",
@@ -6910,31 +6882,6 @@
     ],
     "apply_link": "https://www.buddy4study.com/scholarship/ongc-merit-scholarship",
     "url": "https://www.buddy4study.com/scholarship/ongc-merit-scholarship"
-  },
-  {
-    "scholarship_name": "PRS Legislative Research Internship | Get Variable Benefits",
-    "category": "Internship",
-    "tags": {
-      "state": "All India",
-      "gender": "All",
-      "class": []
-    },
-    "requirements": {
-      "min_percentage": 60,
-      "max_family_income": 600000
-    },
-    "scholarship_amount": "Variable",
-    "application_deadline": "Open",
-    "provider": "Buddy4Study",
-    "region": "India",
-    "summary": "",
-    "eligibility": "",
-    "benefits": "",
-    "key_points": [
-      "Check official link for details"
-    ],
-    "apply_link": "https://www.buddy4study.com/scholarship/prs-legislative-research-internship",
-    "url": "https://www.buddy4study.com/scholarship/prs-legislative-research-internship"
   },
   {
     "scholarship_name": "ICTS - S.N. Bhatt Memorial Excellence Fellowship Program 2026 | [Win stipends and accommodation]",
@@ -7035,8 +6982,8 @@
     "key_points": [
       "Check official link for details"
     ],
-    "apply_link": "https://www.buddy4study.com/scholarship/drdo-tbrl-internship",
-    "url": "https://www.buddy4study.com/scholarship/drdo-tbrl-internship"
+    "apply_link": "https://www.buddy4study.com/scholarship/drdo-vrde-internship-2026",
+    "url": "https://www.buddy4study.com/scholarship/drdo-vrde-internship-2026"
   },
   {
     "scholarship_name": "AICTE-OUHM Technical Internship 2026 | [Win INR 7,500 per month]",
@@ -7320,34 +7267,6 @@
     "url": "https://www.buddy4study.com/scholarship/rolls-royce-wings4her-scholarship-for-women-engineering-students-2026-27"
   },
   {
-    "scholarship_name": "Tata Capital Pankh Scholarship for Class 11th and 12th Students (2026-27)",
-    "category": "Scholarship",
-    "tags": {
-      "state": "All India",
-      "gender": "Female",
-      "class": [
-        "Class 12",
-        "UG"
-      ]
-    },
-    "requirements": {
-      "min_percentage": 60,
-      "max_family_income": 600000
-    },
-    "scholarship_amount": "Scholarship up to INR 15,000",
-    "application_deadline": "2026-11-30",
-    "provider": "Tata Capital Limited",
-    "region": "India",
-    "summary": "Selected students will receive scholarship benefits as mentioned below: Students scoring 60% to 80% marks will receive up to 80% of tuition/course fees or INR 10,000 , whichever...",
-    "eligibility": "Open to Indian students currently enrolled in Classes 11 or 12 at a recognised educational institution in India . Applicants must have secured at least 60% marks in the preceding academic year. Annual parental income from all sources must not exceed INR 4...",
-    "benefits": "Selected students will receive scholarship benefits as mentioned below: Students scoring 60% to 80% marks will receive up to 80% of tuition/course fees or INR 10,000 , whichever is less. Students scoring above 80% and...",
-    "key_points": [
-      "Apply by 2026-11-30"
-    ],
-    "apply_link": "https://forms.buddy4study.com/application/TCPS37/instruction",
-    "url": "https://www.buddy4study.com/scholarship/tata-capital-pankh-scholarship-for-class-11th-and-12th-students"
-  },
-  {
     "scholarship_name": "Baba Gurbachan Singh Scholarship Scheme 2026-27",
     "category": "Scholarship",
     "tags": {
@@ -7496,34 +7415,6 @@
     ],
     "apply_link": "https://www.buddy4study.com/scholarship/indianoil-acers-sports-scholarship",
     "url": "https://www.buddy4study.com/scholarship/indianoil-acers-sports-scholarship"
-  },
-  {
-    "scholarship_name": "Buddy4Study India Foundation Scholarship for Class 11 & 12 students",
-    "category": "Scholarship",
-    "tags": {
-      "state": "All India",
-      "gender": "Female",
-      "class": [
-        "Class 12",
-        "UG"
-      ]
-    },
-    "requirements": {
-      "min_percentage": 60,
-      "max_family_income": 600000
-    },
-    "scholarship_amount": "Scholarships in the range of INR 6,000 to INR 24,000",
-    "application_deadline": "2026-11-30",
-    "provider": "Buddy4Study India Foundation Scholarship",
-    "region": "India",
-    "summary": "Scholarships in the range of INR 6,000 - INR 24,000 Automatic application submission assistance for other matching scholarship programmes implemented by Buddy4Study India...",
-    "eligibility": "Open to Indian students studying in Class 11 or 12, and Class 12th pass students (including those who completed Class 12 in the 2025&ndash;26 academic session). Applicants must have secured a minimum of 60% marks or equivalent in the last class attended...",
-    "benefits": "Scholarships in the range of INR 6,000 - INR 24,000 Automatic application submission assistance for other matching scholarship programmes implemented by Buddy4Study India Foundation",
-    "key_points": [
-      "Apply by 2026-11-30"
-    ],
-    "apply_link": "https://www.buddy4study.com/application/B4SIF1/instruction",
-    "url": "https://www.buddy4study.com/scholarship/b4sif-1"
   },
   {
     "scholarship_name": "beVisioneers Mercedes-Benz Fellowship 2027–28 | Get Project Scholarships up to €15,000",
@@ -7778,6 +7669,420 @@
     "url": "https://www.buddy4study.com/scholarship/telangana-pre-matric-scholarships-for-sc-st-bc-disabled-welfare"
   },
   {
+    "scholarship_name": "AICTE Swanath Scholarship Scheme 2026-27",
+    "category": "Scholarship",
+    "tags": {
+      "state": "All India",
+      "gender": "All",
+      "class": [
+        "UG",
+        "Diploma"
+      ]
+    },
+    "requirements": {
+      "min_percentage": 60,
+      "max_family_income": 600000
+    },
+    "scholarship_amount": "₹50,000 per annum for every year of study",
+    "application_deadline": "2026-11-30",
+    "provider": "All India Council For Technical Education (AICTE) Scholarships 2026-27",
+    "region": "India",
+    "summary": "Selected candidates will receive a lump sum of ₹50,000 per year through the DBT mode to cover college fees, computer purchases, stationery, books, equipment, software, etc. This...",
+    "eligibility": "To be eligible, an applicant must:- be an Indian national be a ward impacted by COVID-19 (i.e., lost one or both parents due to COVID-19) or a ward of Armed Forces and Central Paramilitary Forces personnel martyred in action (Shaheed) or a ward of a PwD...",
+    "benefits": "Selected candidates will receive a lump sum of ₹50,000 per year through the DBT mode to cover college fees, computer purchases, stationery, books, equipment, software, etc. This amount is for the entire year of study...",
+    "key_points": [
+      "Apply by 2026-11-30"
+    ],
+    "apply_link": "https://scholarships.gov.in/",
+    "url": "https://www.buddy4study.com/scholarship/aicte-swanath-scholarship-scheme-technical-diploma-degree"
+  },
+  {
+    "scholarship_name": "Saraf and Partners Internship 2027",
+    "category": "Internship",
+    "tags": {
+      "state": "All India",
+      "gender": "All",
+      "class": []
+    },
+    "requirements": {
+      "min_percentage": 60,
+      "max_family_income": 600000
+    },
+    "scholarship_amount": "Variable",
+    "application_deadline": "Open",
+    "provider": "Buddy4Study",
+    "region": "India",
+    "summary": "",
+    "eligibility": "",
+    "benefits": "",
+    "key_points": [
+      "Check official link for details"
+    ],
+    "apply_link": "https://www.buddy4study.com/scholarship/saraf-and-partners-internship",
+    "url": "https://www.buddy4study.com/scholarship/saraf-and-partners-internship"
+  },
+  {
+    "scholarship_name": "The SHRESHTA (NETS) 2027",
+    "category": "Scholarship",
+    "tags": {
+      "state": "All India",
+      "gender": "All",
+      "class": []
+    },
+    "requirements": {
+      "min_percentage": 60,
+      "max_family_income": 600000
+    },
+    "scholarship_amount": "Variable",
+    "application_deadline": "Open",
+    "provider": "Buddy4Study",
+    "region": "India",
+    "summary": "",
+    "eligibility": "",
+    "benefits": "",
+    "key_points": [
+      "Check official link for details"
+    ],
+    "apply_link": "https://www.buddy4study.com/scholarship/shreshta-nets",
+    "url": "https://www.buddy4study.com/scholarship/shreshta-nets"
+  },
+  {
+    "scholarship_name": "CRGD Young Researchers Fellowship 2026 | Variable Benefits",
+    "category": "Fellowship",
+    "tags": {
+      "state": "All India",
+      "gender": "All",
+      "class": []
+    },
+    "requirements": {
+      "min_percentage": 60,
+      "max_family_income": 600000
+    },
+    "scholarship_amount": "Variable",
+    "application_deadline": "Open",
+    "provider": "Buddy4Study",
+    "region": "India",
+    "summary": "",
+    "eligibility": "",
+    "benefits": "",
+    "key_points": [
+      "Check official link for details"
+    ],
+    "apply_link": "https://www.buddy4study.com/scholarship/crgd-young-researchers-fellowship",
+    "url": "https://www.buddy4study.com/scholarship/crgd-young-researchers-fellowship"
+  },
+  {
+    "scholarship_name": "CRGD Communications and Outreach Internship 2026 | Win Variable Benefits",
+    "category": "Internship",
+    "tags": {
+      "state": "All India",
+      "gender": "All",
+      "class": []
+    },
+    "requirements": {
+      "min_percentage": 60,
+      "max_family_income": 600000
+    },
+    "scholarship_amount": "Variable",
+    "application_deadline": "Open",
+    "provider": "Buddy4Study",
+    "region": "India",
+    "summary": "",
+    "eligibility": "",
+    "benefits": "",
+    "key_points": [
+      "Check official link for details"
+    ],
+    "apply_link": "https://www.buddy4study.com/scholarship/crgd-communications-and-outreach-internship",
+    "url": "https://www.buddy4study.com/scholarship/crgd-communications-and-outreach-internship"
+  },
+  {
+    "scholarship_name": "PM Yasasvi Pre-Matric Scholarship Scheme for OBC Students (Class 9 & 10), DNHDD 2026-27",
+    "category": "Scholarship",
+    "tags": {
+      "state": "All India",
+      "gender": "All",
+      "class": [
+        "Class 10",
+        "UG"
+      ]
+    },
+    "requirements": {
+      "min_percentage": 60,
+      "max_family_income": 600000
+    },
+    "scholarship_amount": "An annual scholarship of ₹4,000",
+    "application_deadline": "2026-12-30",
+    "provider": "Dadra Nagar Haveli and Daman & Diu Scholarships",
+    "region": "India",
+    "summary": "Selected candidates will receive a scholarship of ₹4,000 per annum. Note:- The scholarship will be awarded until the candidate passes Class 10, subject to maintaining...",
+    "eligibility": "To be eligible, an applicant must:- be an Indian citizen be a domicile of Dadra Nagar Haveli or Daman and Diu belong to the Other Backwards Classes (OBC) category be studying full-time in Class 9 or 10 in a government school/institute have a minimum of 75%...",
+    "benefits": "Selected candidates will receive a scholarship of ₹4,000 per annum. Note:- The scholarship will be awarded until the candidate passes Class 10, subject to maintaining satisfactory academic performance and a 75%...",
+    "key_points": [
+      "Apply by 2026-12-30"
+    ],
+    "apply_link": "https://scholarships.gov.in/allschemesdomicile",
+    "url": "https://www.buddy4study.com/scholarship/pm-yasasvi-pre-matric-scholarship-scheme-for-obc-students-class-nine-and-ten-dnhdd"
+  },
+  {
+    "scholarship_name": "Gateway House Internship Programme 2026–27 | WIN variable benefits",
+    "category": "Internship",
+    "tags": {
+      "state": "All India",
+      "gender": "All",
+      "class": []
+    },
+    "requirements": {
+      "min_percentage": 60,
+      "max_family_income": 600000
+    },
+    "scholarship_amount": "Variable",
+    "application_deadline": "Open",
+    "provider": "Buddy4Study",
+    "region": "India",
+    "summary": "",
+    "eligibility": "",
+    "benefits": "",
+    "key_points": [
+      "Check official link for details"
+    ],
+    "apply_link": "https://www.buddy4study.com/scholarship/gateway-house-internship-programme",
+    "url": "https://www.buddy4study.com/scholarship/gateway-house-internship-programme"
+  },
+  {
+    "scholarship_name": "Prime Minister Early Career Research Grant | Research Grant up to ₹60 Lakh",
+    "category": "Scholarship",
+    "tags": {
+      "state": "All India",
+      "gender": "All",
+      "class": []
+    },
+    "requirements": {
+      "min_percentage": 60,
+      "max_family_income": 600000
+    },
+    "scholarship_amount": "Variable",
+    "application_deadline": "Open",
+    "provider": "Buddy4Study",
+    "region": "India",
+    "summary": "",
+    "eligibility": "",
+    "benefits": "",
+    "key_points": [
+      "Check official link for details"
+    ],
+    "apply_link": "https://www.buddy4study.com/scholarship/prime-minister-early-career-research-grant",
+    "url": "https://www.buddy4study.com/scholarship/prime-minister-early-career-research-grant"
+  },
+  {
+    "scholarship_name": "KVRSS SPARK Innovation Awards 2026–27 | Win Up to ₹10,000",
+    "category": "Scholarship",
+    "tags": {
+      "state": "All India",
+      "gender": "All",
+      "class": []
+    },
+    "requirements": {
+      "min_percentage": 60,
+      "max_family_income": 600000
+    },
+    "scholarship_amount": "Variable",
+    "application_deadline": "Open",
+    "provider": "Buddy4Study",
+    "region": "India",
+    "summary": "",
+    "eligibility": "",
+    "benefits": "",
+    "key_points": [
+      "Check official link for details"
+    ],
+    "apply_link": "https://www.buddy4study.com/scholarship/kvrss-spark-innovation-awards",
+    "url": "https://www.buddy4study.com/scholarship/kvrss-spark-innovation-awards"
+  },
+  {
+    "scholarship_name": "NIF Translation Fellowship 2027 | [Win INR 6,00,000 for 6 months]",
+    "category": "Fellowship",
+    "tags": {
+      "state": "All India",
+      "gender": "All",
+      "class": []
+    },
+    "requirements": {
+      "min_percentage": 60,
+      "max_family_income": 600000
+    },
+    "scholarship_amount": "Variable",
+    "application_deadline": "Open",
+    "provider": "Buddy4Study",
+    "region": "India",
+    "summary": "",
+    "eligibility": "",
+    "benefits": "",
+    "key_points": [
+      "Check official link for details"
+    ],
+    "apply_link": "https://www.buddy4study.com/scholarship/new-india-foundation-fellowship",
+    "url": "https://www.buddy4study.com/scholarship/new-india-foundation-fellowship"
+  },
+  {
+    "scholarship_name": "Syngene Early Career Research Awards 2026–27 | [Get Research Grant of ₹50 Lakh]",
+    "category": "Scholarship",
+    "tags": {
+      "state": "All India",
+      "gender": "All",
+      "class": []
+    },
+    "requirements": {
+      "min_percentage": 60,
+      "max_family_income": 600000
+    },
+    "scholarship_amount": "Variable",
+    "application_deadline": "Open",
+    "provider": "Buddy4Study",
+    "region": "India",
+    "summary": "",
+    "eligibility": "",
+    "benefits": "",
+    "key_points": [
+      "Check official link for details"
+    ],
+    "apply_link": "https://www.buddy4study.com/scholarship/syngene-early-career-research-awards-2026",
+    "url": "https://www.buddy4study.com/scholarship/syngene-early-career-research-awards-2026"
+  },
+  {
+    "scholarship_name": "Goa's Young Innovator's Award 2026-27 | [Win Up to ₹20,000]",
+    "category": "Scholarship",
+    "tags": {
+      "state": "Goa",
+      "gender": "All",
+      "class": []
+    },
+    "requirements": {
+      "min_percentage": 60,
+      "max_family_income": 600000
+    },
+    "scholarship_amount": "Variable",
+    "application_deadline": "Open",
+    "provider": "Buddy4Study",
+    "region": "India",
+    "summary": "",
+    "eligibility": "",
+    "benefits": "",
+    "key_points": [
+      "Check official link for details"
+    ],
+    "apply_link": "https://www.buddy4study.com/scholarship/goa-young-innovator-s-award-2026",
+    "url": "https://www.buddy4study.com/scholarship/goa-young-innovator-s-award-2026"
+  },
+  {
+    "scholarship_name": "Prime Minister’s Fellowship for Doctoral Research 2026 | [Win up to INR 12.49 lakh per annum]]",
+    "category": "Fellowship",
+    "tags": {
+      "state": "All India",
+      "gender": "All",
+      "class": [
+        "PhD"
+      ]
+    },
+    "requirements": {
+      "min_percentage": 60,
+      "max_family_income": 600000
+    },
+    "scholarship_amount": "Variable",
+    "application_deadline": "Open",
+    "provider": "Buddy4Study",
+    "region": "India",
+    "summary": "",
+    "eligibility": "",
+    "benefits": "",
+    "key_points": [
+      "Check official link for details"
+    ],
+    "apply_link": "https://www.buddy4study.com/scholarship/prime-ministers-fellowship-for-doctoral-research",
+    "url": "https://www.buddy4study.com/scholarship/prime-ministers-fellowship-for-doctoral-research"
+  },
+  {
+    "scholarship_name": "IISD India Internship Programme 2026 | [Win completion certificate]",
+    "category": "Internship",
+    "tags": {
+      "state": "All India",
+      "gender": "All",
+      "class": []
+    },
+    "requirements": {
+      "min_percentage": 60,
+      "max_family_income": 600000
+    },
+    "scholarship_amount": "Variable",
+    "application_deadline": "Open",
+    "provider": "Buddy4Study",
+    "region": "India",
+    "summary": "",
+    "eligibility": "",
+    "benefits": "",
+    "key_points": [
+      "Check official link for details"
+    ],
+    "apply_link": "https://www.buddy4study.com/scholarship/iisd-india-internship-programme",
+    "url": "https://www.buddy4study.com/scholarship/iisd-india-internship-programme"
+  },
+  {
+    "scholarship_name": "Tata Capital Pankh Scholarship for Class 11th and 12th Students (2026-27)",
+    "category": "Scholarship",
+    "tags": {
+      "state": "All India",
+      "gender": "Female",
+      "class": [
+        "Class 12",
+        "UG"
+      ]
+    },
+    "requirements": {
+      "min_percentage": 60,
+      "max_family_income": 600000
+    },
+    "scholarship_amount": "Scholarship up to INR 15,000",
+    "application_deadline": "2026-11-30",
+    "provider": "Tata Capital Limited",
+    "region": "India",
+    "summary": "Selected students will receive scholarship benefits as mentioned below: Students scoring 60% to 80% marks will receive up to 80% of tuition/course fees or INR 10,000 , whichever...",
+    "eligibility": "Open to Indian students currently enrolled in Classes 11 or 12 at a recognised educational institution in India . Applicants must have secured at least 60% marks in the preceding academic year. Annual parental income from all sources must not exceed INR 4...",
+    "benefits": "Selected students will receive scholarship benefits as mentioned below: Students scoring 60% to 80% marks will receive up to 80% of tuition/course fees or INR 10,000 , whichever is less. Students scoring above 80% and...",
+    "key_points": [
+      "Apply by 2026-11-30"
+    ],
+    "apply_link": "https://forms.buddy4study.com/application/TCPS37/instruction",
+    "url": "https://www.buddy4study.com/scholarship/tata-capital-pankh-scholarship-for-class-11th-and-12th-students"
+  },
+  {
+    "scholarship_name": "Buddy4Study India Foundation Scholarship for Class 11 & 12 students",
+    "category": "Scholarship",
+    "tags": {
+      "state": "All India",
+      "gender": "Female",
+      "class": [
+        "Class 12",
+        "UG"
+      ]
+    },
+    "requirements": {
+      "min_percentage": 60,
+      "max_family_income": 600000
+    },
+    "scholarship_amount": "Scholarships in the range of INR 6,000 to INR 24,000",
+    "application_deadline": "2026-11-30",
+    "provider": "Buddy4Study India Foundation Scholarship",
+    "region": "India",
+    "summary": "Scholarships in the range of INR 6,000 - INR 24,000 Automatic application submission assistance for other matching scholarship programmes implemented by Buddy4Study India...",
+    "eligibility": "Open to Indian students studying in Class 11 or 12, and Class 12th pass students (including those who completed Class 12 in the 2025&ndash;26 academic session). Applicants must have secured a minimum of 60% marks or equivalent in the last class attended...",
+    "benefits": "Scholarships in the range of INR 6,000 - INR 24,000 Automatic application submission assistance for other matching scholarship programmes implemented by Buddy4Study India Foundation",
+    "key_points": [
+      "Apply by 2026-11-30"
+    ],
+    "apply_link": "https://www.buddy4study.com/application/B4SIF1/instruction",
+    "url": "https://www.buddy4study.com/scholarship/b4sif-1"
+  },
+  {
     "scholarship_name": "Indic AI Scholarship Program CAT 2027",
     "category": "Scholarship",
     "tags": {
@@ -7803,6 +8108,31 @@
       "Apply by 2026-11-30"
     ],
     "apply_link": "https://forms.buddy4study.com/application/IASP2/instruction",
-    "url": "https://www.buddy4study.com/scholarship/indic-ai-scholarship-program-cuet"
+    "url": "https://www.buddy4study.com/scholarship/indic-ai-scholarship-program-clat"
+  },
+  {
+    "scholarship_name": "Vidhi Bengal Internship 2026 | Get Variable benefits",
+    "category": "Internship",
+    "tags": {
+      "state": "All India",
+      "gender": "All",
+      "class": []
+    },
+    "requirements": {
+      "min_percentage": 60,
+      "max_family_income": 600000
+    },
+    "scholarship_amount": "Variable",
+    "application_deadline": "Open",
+    "provider": "Buddy4Study",
+    "region": "India",
+    "summary": "",
+    "eligibility": "",
+    "benefits": "",
+    "key_points": [
+      "Check official link for details"
+    ],
+    "apply_link": "https://www.buddy4study.com/scholarship/vidhi-bengal-internship-programme",
+    "url": "https://www.buddy4study.com/scholarship/vidhi-bengal-internship-programme"
   }
 ]
